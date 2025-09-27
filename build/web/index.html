@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        form {
+            margin: 50px auto;
+            width: 300px;
+        }
+
+        body{
+            text-align: center;
+
+            font-family: sans-serif;
+            background: radial-gradient(circle, white 50%, darkblue 100%);
+        }
+
+        h1{
+            margin-top: 120px;
+            text-align: center;
+        }
+
+    </style>
+    <head>
+        <title>Aplicación vida propia - Sergio</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Complete el formulario:</h1>
+
+        <form action="empleadosServlet">
+            <label for="fname">Nombre:</label><br>
+            <input type="text" id="txtName" name="txtName"><br>
+            <label for="lname">Departamento:</label><br>
+            <input type="text" id="txtDepartament" name="txtDepartament"><br><br>
+            <input type="submit" value="Submit">
+        </form> 
+
+    </body>
+</html>
